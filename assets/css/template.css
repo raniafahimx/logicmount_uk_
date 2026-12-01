@@ -3,7 +3,10 @@
   --bs-font-family-heading: 'Literata', serif;
 }
 
-/* =====================================   RESPONSIVE HERO HEADING   Bootstrap Studio - All Breakpoints===================================== */
+/* =====================================
+   RESPONSIVE HERO HEADING
+   Bootstrap Studio - All Breakpoints
+===================================== */
 
 /* XXL - Large Desktop */
 
@@ -88,9 +91,15 @@
   margin-top: auto;
 }
 
-/* =====================================================   LOGICMOUNT UK - FAQ ACCORDION   COMPLETE RESPONSIVE CSS   Bootstrap 5 | XS, SM, MD, LG, XL, XXL===================================================== */
+/* =====================================================
+   LOGICMOUNT UK - FAQ ACCORDION
+   COMPLETE RESPONSIVE CSS
+   Bootstrap 5 | XS, SM, MD, LG, XL, XXL
+===================================================== */
 
-/* =====================================================   1. MAIN FAQ CONTAINER===================================================== */
+/* =====================================================
+   1. MAIN FAQ CONTAINER
+===================================================== */
 
 #accordion-1-faq_responsive {
   display: block !important;
@@ -106,7 +115,9 @@
   overflow: hidden !important;
 }
 
-/* =====================================================   2. ACCORDION STRUCTURE===================================================== */
+/* =====================================================
+   2. ACCORDION STRUCTURE
+===================================================== */
 
 #accordion-1-faq_responsive, #accordion-1-faq_responsive .accordion-item, #accordion-1-faq_responsive .accordion-header, #accordion-1-faq_responsive .accordion-collapse, #accordion-1-faq_responsive .accordion-body {
   min-width: 0 !important;
@@ -119,7 +130,9 @@
   background: transparent !important;
 }
 
-/* =====================================================   3. FAQ QUESTIONS===================================================== */
+/* =====================================================
+   3. FAQ QUESTIONS
+===================================================== */
 
 #accordion-1-faq_responsive .accordion-button {
   display: flex !important;
@@ -147,7 +160,9 @@
   flex-shrink: 0 !important;
 }
 
-/* =====================================================   4. FAQ ANSWERS===================================================== */
+/* =====================================================
+   4. FAQ ANSWERS
+===================================================== */
 
 #accordion-1-faq_responsive .accordion-body {
   display: block !important;
@@ -167,7 +182,10 @@
   overflow-wrap: break-word !important;
 }
 
-/* =====================================================   5. EXTRA LARGE DESKTOP (XXL)   1400px and above===================================================== */
+/* =====================================================
+   5. EXTRA LARGE DESKTOP (XXL)
+   1400px and above
+===================================================== */
 
 @media (min-width: 1400px) {
   #accordion-1-faq_responsive {
@@ -177,7 +195,10 @@
   }
 }
 
-/* =====================================================   6. LARGE DESKTOP (XL)   1200px - 1399px===================================================== */
+/* =====================================================
+   6. LARGE DESKTOP (XL)
+   1200px - 1399px
+===================================================== */
 
 @media (min-width: 1200px) and (max-width: 1399.98px) {
   #accordion-1-faq_responsive {
@@ -187,7 +208,10 @@
   }
 }
 
-/* =====================================================   7. LAPTOP (LG)   992px - 1199px===================================================== */
+/* =====================================================
+   7. LAPTOP (LG)
+   992px - 1199px
+===================================================== */
 
 @media (min-width: 992px) and (max-width: 1199.98px) {
   #accordion-1-faq_responsive {
@@ -210,7 +234,10 @@
   }
 }
 
-/* =====================================================   8. TABLET (MD)   768px - 991px===================================================== */
+/* =====================================================
+   8. TABLET (MD)
+   768px - 991px
+===================================================== */
 
 @media (min-width: 768px) and (max-width: 991.98px) {
   #accordion-1-faq_responsive {
@@ -236,7 +263,10 @@
   }
 }
 
-/* =====================================================   9. SMALL TABLETS (SM)   576px - 767px===================================================== */
+/* =====================================================
+   9. SMALL TABLETS (SM)
+   576px - 767px
+===================================================== */
 
 @media (min-width: 576px) and (max-width: 767.98px) {
   #accordion-1-faq_responsive {
@@ -262,7 +292,10 @@
   }
 }
 
-/* =====================================================   10. MOBILE (XS)   320px - 575px===================================================== */
+/* =====================================================
+   10. MOBILE (XS)
+   320px - 575px
+===================================================== */
 
 @media (max-width: 575.98px) {
   #accordion-1-faq_responsive {
@@ -305,7 +338,10 @@
   }
 }
 
-/* =====================================================   11. EXTRA SMALL IPHONES   320px - 375px===================================================== */
+/* =====================================================
+   11. EXTRA SMALL IPHONES
+   320px - 375px
+===================================================== */
 
 @media (max-width: 375px) {
   #accordion-1-faq_responsive {
@@ -329,7 +365,9 @@
   }
 }
 
-/* =====================================================   12. PREVENT HORIZONTAL OVERFLOW===================================================== */
+/* =====================================================
+   12. PREVENT HORIZONTAL OVERFLOW
+===================================================== */
 
 #accordion-1-faq_responsive * {
   box-sizing: border-box !important;
@@ -337,5 +375,96 @@
 
 #accordion-1-faq_responsive img, #accordion-1-faq_responsive iframe, #accordion-1-faq_responsive table {
   max-width: 100% !important;
+}
+
+/* Medium devices (tablets) */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .hero-description {
+    width: 90%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Large devices */
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-description {
+    width: 90%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Extra large devices */
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .hero-description {
+    width: 90%;
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Extra extra large devices */
+
+@media (min-width: 1400px) {
+  .hero-description {
+    width: 90%;
+    max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* MD: 768px – 991px */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .text-body-secondary.lede.hero-description {
+    width: 90%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* LG: 992px – 1199px */
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .text-body-secondary.lede.hero-description {
+    width: 90%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* XL: 1200px – 1399px */
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .text-body-secondary.lede.hero-description {
+    width: 90%;
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* XXL: 1400px and above */
+
+@media (min-width: 1400px) {
+  .text-body-secondary.lede.hero-description {
+    width: 90%;
+    max-width: 1250px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.text-body-secondary.lede.hero-description {
 }
 
