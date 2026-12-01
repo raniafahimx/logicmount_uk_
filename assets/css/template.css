@@ -468,3 +468,9 @@
 .text-body-secondary.lede.hero-description {
 }
 
+@media (max-width: 991.98px) {
+  .col-lg-5.align-self-stretch.order-lg-2 {
+    margin-top: 30px !important;
+  }
+}
+
