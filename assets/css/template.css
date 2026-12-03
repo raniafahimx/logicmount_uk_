@@ -474,3 +474,63 @@
   }
 }
 
+/* Fix dropdown navigation on XS, SM and MD */
+
+/* Make all navigation links consistent */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link, .navbar-nav .dropdown-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    padding: 10px 15px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+  }
+}
+
+/* Remove unwanted dropdown button styling */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .dropdown-toggle {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none;
+  }
+}
+
+/* Align dropdown arrows */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .dropdown-toggle::after {
+    margin-left: 10px;
+    flex-shrink: 0;
+  }
+}
+
+/* Keep dropdown menus properly aligned */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .dropdown-menu {
+    position: static !important;
+    width: 100%;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 5px 15px;
+    transform: none !important;
+  }
+}
+
+/* Style dropdown submenu links */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .dropdown-menu .dropdown-item {
+    padding: 9px 15px;
+    white-space: normal;
+  }
+}
+
