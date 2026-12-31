@@ -534,3 +534,87 @@
   }
 }
 
+h2 {
+}
+
+/* Make all service cards equal height */
+
+.service-card {
+  height: 100%;
+}
+
+/* Make the card content use vertical flex layout */
+
+.service-card .card-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Push Learn More to the bottom */
+
+.service-card .learn-more {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Stretch all columns equally */
+
+.services-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.services-row > div {
+  display: flex;
+}
+
+.services-row .service-card {
+  width: 100%;
+}
+
+/* Platform links */
+
+.platform-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 350px;
+  text-decoration: none;
+}
+
+/* Consistent arrow alignment */
+
+.platform-link::after {
+  content: "»";
+  font-size: 25px;
+  color: #526b91;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+/* Remove default link decoration */
+
+.platform-link:hover {
+  text-decoration: none;
+}
+
+button[data-filter].btn {
+  background-color: #ffffff !important;
+  border: 1px solid #1d4076 !important;
+  color: #1d4076 !important;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+button[data-filter].btn:hover, button[data-filter].btn:focus-visible, button[data-filter].btn:active, button[data-filter].btn.active {
+  background-color: #1d4076 !important;
+  border-color: #1d4076 !important;
+  color: #ffffff !important;
+}
+
+button[data-filter].btn:focus {
+  box-shadow: 0 0 0 .2rem rgba(29, 64, 118, .25) !important;
+}
+
